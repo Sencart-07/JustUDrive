@@ -1,0 +1,245 @@
+[
+ {
+  "name": "Maruti Swift",
+  "cat": "Budget",
+  "seats": 5,
+  "ac": 1,
+  "price": 1499,
+  "perKm": 10,
+  "auto": 0
+ },
+ {
+  "name": "Maruti Ignis",
+  "cat": "Budget",
+  "seats": 5,
+  "ac": 1,
+  "price": 1499,
+  "perKm": 10,
+  "auto": 0
+ },
+ {
+  "name": "Renault Triber",
+  "cat": "Budget",
+  "seats": 7,
+  "ac": 1,
+  "price": 1499,
+  "perKm": 11,
+  "auto": 0
+ },
+ {
+  "name": "Hyundai Eon",
+  "cat": "Budget",
+  "seats": 5,
+  "ac": 1,
+  "price": 1499,
+  "perKm": 9,
+  "auto": 0
+ },
+ {
+  "name": "Maruti Alto",
+  "cat": "Budget",
+  "seats": 4,
+  "ac": 1,
+  "price": 1499,
+  "perKm": 9,
+  "auto": 0
+ },
+ {
+  "name": "Maruti Fronx",
+  "cat": "Sedan",
+  "seats": 5,
+  "ac": 1,
+  "price": 2000,
+  "perKm": 12,
+  "auto": 0
+ },
+ {
+  "name": "Maruti Dzire",
+  "cat": "Sedan",
+  "seats": 5,
+  "ac": 1,
+  "price": 2000,
+  "perKm": 11,
+  "auto": 0
+ },
+ {
+  "name": "Honda Amaze",
+  "cat": "Sedan",
+  "seats": 5,
+  "ac": 1,
+  "price": 2000,
+  "perKm": 12,
+  "auto": 0
+ },
+ {
+  "name": "Hyundai Aura",
+  "cat": "Sedan",
+  "seats": 5,
+  "ac": 1,
+  "price": 2000,
+  "perKm": 12,
+  "auto": 0
+ },
+ {
+  "name": "Maruti Swift (Mid Variant)",
+  "cat": "Sedan",
+  "seats": 5,
+  "ac": 1,
+  "price": 2000,
+  "perKm": 11,
+  "auto": 0
+ },
+ {
+  "name": "Maruti Fronx (Top Model)",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 2500,
+  "perKm": 13,
+  "auto": 1
+ },
+ {
+  "name": "Maruti Dzire (Automatic)",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 2500,
+  "perKm": 13,
+  "auto": 1
+ },
+ {
+  "name": "Maruti Fronx 2025 Model",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 2500,
+  "perKm": 13,
+  "auto": 1
+ },
+ {
+  "name": "Maruti Dzire 2026 Model",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 2500,
+  "perKm": 13,
+  "auto": 1
+ },
+ {
+  "name": "Maruti Swift 2025 Model",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 2500,
+  "perKm": 12,
+  "auto": 1
+ },
+ {
+  "name": "Maruti Baleno",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 2500,
+  "perKm": 12,
+  "auto": 1
+ },
+ {
+  "name": "Honda City",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 3000,
+  "perKm": 14,
+  "auto": 1
+ },
+ {
+  "name": "Hyundai Verna",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 3000,
+  "perKm": 14,
+  "auto": 1
+ },
+ {
+  "name": "Mahindra Bolero",
+  "cat": "Premium",
+  "seats": 7,
+  "ac": 1,
+  "price": 2800,
+  "perKm": 14,
+  "auto": 0
+ },
+ {
+  "name": "Maruti Ertiga (7 Seater)",
+  "cat": "Premium",
+  "seats": 7,
+  "ac": 1,
+  "price": 3000,
+  "perKm": 14,
+  "auto": 1
+ },
+ {
+  "name": "Maruti XL6 (6/7 Seater)",
+  "cat": "Premium",
+  "seats": 6,
+  "ac": 1,
+  "price": 3200,
+  "perKm": 15,
+  "auto": 1
+ },
+ {
+  "name": "Scorpio Classic",
+  "cat": "Premium",
+  "seats": 7,
+  "ac": 1,
+  "price": 3500,
+  "perKm": 16,
+  "auto": 0
+ },
+ {
+  "name": "Mahindra Thar",
+  "cat": "Premium",
+  "seats": 4,
+  "ac": 1,
+  "price": 4000,
+  "perKm": 17,
+  "auto": 1
+ },
+ {
+  "name": "MG Hector",
+  "cat": "Premium",
+  "seats": 5,
+  "ac": 1,
+  "price": 4000,
+  "perKm": 18,
+  "auto": 1
+ },
+ {
+  "name": "Scorpio-N",
+  "cat": "Premium",
+  "seats": 7,
+  "ac": 1,
+  "price": 4500,
+  "perKm": 18,
+  "auto": 1
+ },
+ {
+  "name": "Mahindra XUV700",
+  "cat": "Premium",
+  "seats": 7,
+  "ac": 1,
+  "price": 5000,
+  "perKm": 20,
+  "auto": 1
+ },
+ {
+  "name": "Toyota Fortuner",
+  "cat": "Premium",
+  "seats": 7,
+  "ac": 1,
+  "price": 7000,
+  "perKm": 24,
+  "auto": 1
+ }
+]

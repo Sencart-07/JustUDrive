@@ -1,0 +1,1 @@
+{ "name": "just-u-drive", "version": "1.0.0", "private": true, "description": "Car rental website for Lucknow", "scripts": { "start": "node --experimental-sqlite server.js" }, "engines": { "node": ">=22.13" } }
